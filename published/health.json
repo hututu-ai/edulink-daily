@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T08:49:24.827Z",
+  "checkedAt": "2026-11-29T21:19:38.990Z",
   "checks": [
     {
       "name": "public-body-and-archive",
@@ -9,7 +9,7 @@
     {
       "name": "natural-cron-trigger",
       "passed": true,
-      "expected": true,
+      "expected": false,
       "lastScheduledAt": "2026-11-29T01:00:23.000Z"
     },
     {
