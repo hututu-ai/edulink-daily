@@ -1083,22 +1083,22 @@
   "automation": {
     "provider": "cloudflare",
     "lastSchedule": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "cron": "0 1 * * *",
-      "scheduledAt": "2026-12-17T01:00:23.000Z",
-      "receivedAt": "2026-12-17T01:00:23.694Z",
+      "scheduledAt": "2026-12-18T01:00:23.000Z",
+      "receivedAt": "2026-12-18T01:00:24.200Z",
       "source": "cloudflare-cron"
     },
-    "date": "2026-12-17",
-    "startedAt": "2026-12-17T01:00:26.698Z",
-    "finishedAt": "2026-12-17T01:02:56.243Z",
+    "date": "2026-12-18",
+    "startedAt": "2026-12-18T00:30:04.031Z",
+    "finishedAt": "2026-12-18T00:32:30.797Z",
     "status": "no-new-content",
     "publishedIssue": null,
     "sections": [
       {
         "section": "works",
         "status": "no-new-content",
-        "checkedAt": "2026-12-17T01:00:39.405Z",
+        "checkedAt": "2026-12-18T00:30:13.499Z",
         "checked": 1,
         "qualified": 0,
         "published": 0,
@@ -1108,7 +1108,7 @@
       {
         "section": "tools",
         "status": "no-new-content",
-        "checkedAt": "2026-12-17T01:01:11.474Z",
+        "checkedAt": "2026-12-18T00:30:45.887Z",
         "checked": 1,
         "qualified": 0,
         "published": 0,
@@ -1118,7 +1118,7 @@
       {
         "section": "benefit",
         "status": "no-new-content",
-        "checkedAt": "2026-12-17T01:01:48.016Z",
+        "checkedAt": "2026-12-18T00:31:22.645Z",
         "checked": 1,
         "qualified": 0,
         "published": 0,
@@ -1128,7 +1128,7 @@
       {
         "section": "lessons",
         "status": "no-new-content",
-        "checkedAt": "2026-12-17T01:02:22.613Z",
+        "checkedAt": "2026-12-18T00:31:58.144Z",
         "checked": 1,
         "qualified": 0,
         "published": 0,
@@ -1139,8 +1139,8 @@
     "note": "四栏目分别检查；没有新内容时保留上一期。"
   },
   "sourceChecks": {
-    "date": "2026-12-17",
-    "checkedAt": "2026-12-17T22:49:51.531Z",
+    "date": "2026-12-18",
+    "checkedAt": "2026-12-18T06:39:41.106Z",
     "sources": [
       {
         "id": "province-01",
@@ -1148,7 +1148,7 @@
         "province": "北京",
         "url": "https://jw.beijing.gov.cn/tzgg/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.674Z",
+        "checkedAt": "2026-12-18T00:30:05.451Z",
         "candidates": 0
       },
       {
@@ -1157,7 +1157,7 @@
         "province": "天津",
         "url": "https://jy.tj.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.426Z",
+        "checkedAt": "2026-12-18T00:30:05.506Z",
         "candidates": 0
       },
       {
@@ -1166,7 +1166,7 @@
         "province": "河北",
         "url": "https://www.hee.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.365Z",
+        "checkedAt": "2026-12-18T00:30:05.585Z",
         "candidates": 0
       },
       {
@@ -1175,7 +1175,7 @@
         "province": "山西",
         "url": "https://jyt.shanxi.gov.cn",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.355Z",
+        "checkedAt": "2026-12-18T00:30:05.615Z",
         "candidates": 0
       },
       {
@@ -1184,7 +1184,7 @@
         "province": "内蒙古",
         "url": "https://jyt.nmg.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.428Z",
+        "checkedAt": "2026-12-18T00:30:05.540Z",
         "candidates": 0
       },
       {
@@ -1193,7 +1193,7 @@
         "province": "辽宁",
         "url": "https://jyt.ln.gov.cn/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.355Z",
+        "checkedAt": "2026-12-18T00:30:05.666Z",
         "candidates": 0
       },
       {
@@ -1201,8 +1201,8 @@
         "name": "吉林省教育厅",
         "province": "吉林",
         "url": "https://jyt.jl.gov.cn/",
-        "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.486Z",
+        "status": "failed",
+        "checkedAt": "2026-12-18T00:30:05.452Z",
         "candidates": 0
       },
       {
@@ -1211,7 +1211,7 @@
         "province": "黑龙江",
         "url": "https://jyt.hlj.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.526Z",
+        "checkedAt": "2026-12-18T00:30:05.580Z",
         "candidates": 0
       },
       {
@@ -1220,7 +1220,7 @@
         "province": "上海",
         "url": "https://edu.sh.gov.cn/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.421Z",
+        "checkedAt": "2026-12-18T00:30:05.446Z",
         "candidates": 0
       },
       {
@@ -1229,7 +1229,7 @@
         "province": "江苏",
         "url": "https://jyt.jiangsu.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.353Z",
+        "checkedAt": "2026-12-18T00:30:05.504Z",
         "candidates": 0
       },
       {
@@ -1238,7 +1238,7 @@
         "province": "浙江",
         "url": "https://jyt.zj.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.358Z",
+        "checkedAt": "2026-12-18T00:30:05.616Z",
         "candidates": 0
       },
       {
@@ -1247,7 +1247,7 @@
         "province": "安徽",
         "url": "https://jyt.ah.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.422Z",
+        "checkedAt": "2026-12-18T00:30:05.619Z",
         "candidates": 0
       },
       {
@@ -1256,7 +1256,7 @@
         "province": "福建",
         "url": "https://jyt.fujian.gov.cn/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.453Z",
+        "checkedAt": "2026-12-18T00:30:05.809Z",
         "candidates": 0
       },
       {
@@ -1265,7 +1265,7 @@
         "province": "江西",
         "url": "https://jyt.jiangxi.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.732Z",
+        "checkedAt": "2026-12-18T00:30:05.686Z",
         "candidates": 0
       },
       {
@@ -1274,7 +1274,7 @@
         "province": "山东",
         "url": "https://edu.shandong.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.472Z",
+        "checkedAt": "2026-12-18T00:30:05.619Z",
         "candidates": 0
       },
       {
@@ -1283,7 +1283,7 @@
         "province": "河南",
         "url": "https://jyt.henan.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.537Z",
+        "checkedAt": "2026-12-18T00:30:05.758Z",
         "candidates": 0
       },
       {
@@ -1292,7 +1292,7 @@
         "province": "湖北",
         "url": "https://jyt.hubei.gov.cn/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.507Z",
+        "checkedAt": "2026-12-18T00:30:05.789Z",
         "candidates": 0
       },
       {
@@ -1300,8 +1300,8 @@
         "name": "湖南省教育厅",
         "province": "湖南",
         "url": "https://jyt.hunan.gov.cn/",
-        "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.482Z",
+        "status": "read",
+        "checkedAt": "2026-12-18T00:30:05.662Z",
         "candidates": 0
       },
       {
@@ -1310,7 +1310,7 @@
         "province": "广东",
         "url": "https://edu.gd.gov.cn/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.585Z",
+        "checkedAt": "2026-12-18T00:30:09.779Z",
         "candidates": 0
       },
       {
@@ -1319,7 +1319,7 @@
         "province": "广西",
         "url": "https://jyt.gxzf.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.544Z",
+        "checkedAt": "2026-12-18T00:30:05.697Z",
         "candidates": 0
       },
       {
@@ -1328,7 +1328,7 @@
         "province": "海南",
         "url": "https://edu.hainan.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.616Z",
+        "checkedAt": "2026-12-18T00:30:09.917Z",
         "candidates": 0
       },
       {
@@ -1337,7 +1337,7 @@
         "province": "重庆",
         "url": "https://jw.cq.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.588Z",
+        "checkedAt": "2026-12-18T00:30:09.142Z",
         "candidates": 0
       },
       {
@@ -1346,7 +1346,7 @@
         "province": "四川",
         "url": "https://edu.sc.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:06.005Z",
+        "checkedAt": "2026-12-18T00:30:09.817Z",
         "candidates": 0
       },
       {
@@ -1355,7 +1355,7 @@
         "province": "贵州",
         "url": "https://jyt.guizhou.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.591Z",
+        "checkedAt": "2026-12-18T00:30:09.967Z",
         "candidates": 0
       },
       {
@@ -1364,7 +1364,7 @@
         "province": "云南",
         "url": "https://jyt.yn.gov.cn/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.660Z",
+        "checkedAt": "2026-12-18T00:30:09.809Z",
         "candidates": 0
       },
       {
@@ -1373,7 +1373,7 @@
         "province": "西藏",
         "url": "https://edu.xizang.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.789Z",
+        "checkedAt": "2026-12-18T00:30:09.711Z",
         "candidates": 0
       },
       {
@@ -1382,7 +1382,7 @@
         "province": "陕西",
         "url": "https://jyt.shaanxi.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.628Z",
+        "checkedAt": "2026-12-18T00:30:09.626Z",
         "candidates": 0
       },
       {
@@ -1391,7 +1391,7 @@
         "province": "甘肃",
         "url": "https://jyt.gansu.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.679Z",
+        "checkedAt": "2026-12-18T00:30:09.612Z",
         "candidates": 0
       },
       {
@@ -1400,7 +1400,7 @@
         "province": "青海",
         "url": "https://jyt.qinghai.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.919Z",
+        "checkedAt": "2026-12-18T00:30:09.628Z",
         "candidates": 0
       },
       {
@@ -1409,7 +1409,7 @@
         "province": "宁夏",
         "url": "https://jyt.nx.gov.cn/index.html",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.735Z",
+        "checkedAt": "2026-12-18T00:30:09.337Z",
         "candidates": 0
       },
       {
@@ -1418,7 +1418,7 @@
         "province": "新疆",
         "url": "https://jyt.xinjiang.gov.cn/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.798Z",
+        "checkedAt": "2026-12-18T00:30:09.442Z",
         "candidates": 0
       },
       {
@@ -1427,7 +1427,7 @@
         "province": "全国",
         "url": "https://www.moe.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.742Z",
+        "checkedAt": "2026-12-18T00:30:09.638Z",
         "candidates": 0
       },
       {
@@ -1436,7 +1436,7 @@
         "province": "江苏",
         "url": "https://jyj.suzhou.gov.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.780Z",
+        "checkedAt": "2026-12-18T00:30:09.562Z",
         "candidates": 0
       },
       {
@@ -1445,7 +1445,7 @@
         "province": "陕西",
         "url": "https://jyj.baoji.gov.cn/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.775Z",
+        "checkedAt": "2026-12-18T00:30:09.352Z",
         "candidates": 0
       },
       {
@@ -1454,7 +1454,7 @@
         "province": "全国",
         "url": "https://www.ncet.edu.cn/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.801Z",
+        "checkedAt": "2026-12-18T00:30:09.603Z",
         "candidates": 0
       },
       {
@@ -1463,7 +1463,7 @@
         "province": "江苏",
         "url": "https://jky.czedu.cn/html/node232973.html",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.764Z",
+        "checkedAt": "2026-12-18T00:30:09.549Z",
         "candidates": 0
       },
       {
@@ -1472,7 +1472,7 @@
         "province": "福建",
         "url": "https://jyt.fujian.gov.cn/xxgk/zywj/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:06.224Z",
+        "checkedAt": "2026-12-18T00:30:09.449Z",
         "candidates": 0
       },
       {
@@ -1481,7 +1481,7 @@
         "province": "山东",
         "url": "https://basic.sd.smartedu.cn/cams/cams/home/activity",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:06.040Z",
+        "checkedAt": "2026-12-18T00:30:09.393Z",
         "candidates": 0
       },
       {
@@ -1490,7 +1490,7 @@
         "province": "上海",
         "url": "https://jfy.pudong-edu.sh.cn/Web/PDJFY/4560064-4560000018795.htm?Page=7",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.838Z",
+        "checkedAt": "2026-12-18T00:30:09.217Z",
         "candidates": 0
       },
       {
@@ -1499,7 +1499,7 @@
         "province": "辽宁",
         "url": "https://www.dlteacher.com/",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.842Z",
+        "checkedAt": "2026-12-18T00:30:09.142Z",
         "candidates": 0
       },
       {
@@ -1508,7 +1508,7 @@
         "province": "浙江",
         "url": "https://www.zjstm.org/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:06.072Z",
+        "checkedAt": "2026-12-18T00:30:09.308Z",
         "candidates": 0
       },
       {
@@ -1517,7 +1517,7 @@
         "province": "浙江",
         "url": "https://jyyjy.lcedu.net.cn/col/col10799/index.html",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.823Z",
+        "checkedAt": "2026-12-18T00:30:09.222Z",
         "candidates": 0
       },
       {
@@ -1526,7 +1526,7 @@
         "province": "湖北",
         "url": "https://jyt.hubei.gov.cn/zfxxgk/zc_GK2020/qtzdgkwj_GK2020/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:06.075Z",
+        "checkedAt": "2026-12-18T00:30:09.204Z",
         "candidates": 0
       },
       {
@@ -1535,7 +1535,7 @@
         "province": "广东",
         "url": "https://gzteacher.com/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.898Z",
+        "checkedAt": "2026-12-18T00:30:09.285Z",
         "candidates": 0
       },
       {
@@ -1544,7 +1544,7 @@
         "province": "宁夏",
         "url": "https://show.nxeduyun.com/cams/home/activity",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:05.918Z",
+        "checkedAt": "2026-12-18T00:30:09.104Z",
         "candidates": 0
       },
       {
@@ -1553,7 +1553,7 @@
         "province": "重庆",
         "url": "https://www.cqjyxh.com/tzgg/tz.htm",
         "status": "failed",
-        "checkedAt": "2026-12-17T00:30:06.044Z",
+        "checkedAt": "2026-12-18T00:30:09.112Z",
         "candidates": 0
       },
       {
@@ -1562,7 +1562,7 @@
         "province": "北京",
         "url": "https://www.bjsc.net.cn/bjsc/bgxx/tzgg/qsnhd/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.944Z",
+        "checkedAt": "2026-12-18T00:30:09.150Z",
         "candidates": 0
       },
       {
@@ -1571,7 +1571,7 @@
         "province": "河北",
         "url": "https://shenbao.hbte.com.cn/",
         "status": "read",
-        "checkedAt": "2026-12-17T00:30:05.966Z",
+        "checkedAt": "2026-12-18T00:30:09.111Z",
         "candidates": 0
       }
     ]
