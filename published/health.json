@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T19:36:48.078Z",
+  "checkedAt": "2026-12-24T07:27:38.507Z",
   "checks": [
     {
       "name": "public-body-and-archive",
@@ -9,18 +9,18 @@
     {
       "name": "natural-cron-trigger",
       "passed": true,
-      "expected": false,
-      "lastScheduledAt": "2026-12-23T01:00:23.000Z"
+      "expected": true,
+      "lastScheduledAt": "2026-12-24T01:00:23.000Z"
     },
     {
       "name": "independent-four-section-cloud-run",
-      "passed": true,
-      "date": "2026-12-23",
+      "passed": false,
+      "date": "2026-12-24",
       "status": "no-new-content",
       "sections": [
         {
           "section": "works",
-          "status": "no-new-content",
+          "status": "failed",
           "checked": 1
         },
         {
@@ -41,5 +41,5 @@
       ]
     }
   ],
-  "passed": true
+  "passed": false
 }
