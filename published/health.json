@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T20:33:40.253Z",
+  "checkedAt": "2027-01-01T08:25:52.394Z",
   "checks": [
     {
       "name": "public-body-and-archive",
@@ -9,13 +9,13 @@
     {
       "name": "natural-cron-trigger",
       "passed": true,
-      "expected": false,
-      "lastScheduledAt": "2026-12-31T01:00:23.000Z"
+      "expected": true,
+      "lastScheduledAt": "2027-01-01T01:00:23.000Z"
     },
     {
       "name": "independent-four-section-cloud-run",
       "passed": false,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "status": "no-new-content",
       "sections": [
         {
